@@ -21,7 +21,7 @@ Re-login
 Unpack mytex repo
 ln -sf open.okular open
 ln -sf printer.okular printer
-for i in make-texmf tex tex+ tex- mf dvi+ dvi- ctangle cweave tie ctie; do
+for i in make-texmf tex tex+ tex- mf gftodvi dvi+ dvi- ctangle cweave tie ctie; do
   ln -s ~/mytex/$i ~/bin/
 done
 == cweb ==
@@ -50,8 +50,6 @@ Create ~/bin/dvitype from dvitype/README and
 Unpack gftodvi repo
 Adjust path.ch
 make
-Create ~/bin/gftodvi from gftodvi/README and
-  change /path/to -> ~
 == gftopk ==
 Unpack gftopk repo
 make

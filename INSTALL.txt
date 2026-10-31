@@ -13,6 +13,7 @@ Install the following packages: make patch flex bison gv inkscape ed gawk libc6-
 7) Set unlimited scrollback history
 8) cp /usr/share/konsole/default.keytab ~/.local/share/konsole/
      and change x7f -> b
+   (personal preference)
 ===============================================================
 cat ~/lhplain/bashrc >>~/.bashrc
 mkdir ~/bin
@@ -61,6 +62,7 @@ Disable 'Показывать заголовок документа в заго�
 == dvips ==
 Unpack dvips repo
 make
+echo p /dev/null >~/.dvipsrc
 == keyboard ==
 15 characters are already missing in /usr/share/X11/xkb/symbols/ru -- `[]'~@#$^&{}|<>
 Just make another two characters missing via replacing \/ with «» by changing BKSL line

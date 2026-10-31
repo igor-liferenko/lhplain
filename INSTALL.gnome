@@ -1,4 +1,4 @@
-In gnome-terminal 'Compatibility' tab make backspace generate Control-H
+In gnome-terminal 'Compatibility' tab make backspace generate Control-H (personal preference)
 
 echo stty -ixon >>~/.bashrc
 

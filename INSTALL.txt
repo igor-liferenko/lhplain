@@ -16,6 +16,7 @@ Install the following packages: make patch flex bison gv inkscape ed gawk libc6-
    (personal preference)
 ===============================================================
 cat ~/lhplain/bashrc >>~/.bashrc
+echo p none.map >~/.dvipsrc
 mkdir ~/bin
 Re-login
 == mytex ==
@@ -62,7 +63,6 @@ Disable 'Показывать заголовок документа в заго�
 == dvips ==
 Unpack dvips repo
 make
-echo p /dev/null >~/.dvipsrc
 == keyboard ==
 15 characters are already missing in /usr/share/X11/xkb/symbols/ru -- `[]'~@#$^&{}|<>
 Just make another two characters missing via replacing \/ with «» by changing BKSL line

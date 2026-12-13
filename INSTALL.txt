@@ -1,10 +1,9 @@
 Install the following packages: make patch flex bison gv inkscape ed gawk libc6-dev python3-pyqt5 imagemagick gimp git wmctrl
-Enable access to terminal.
 == correct as root ==
 /etc/ImageMagick-6/policy.xml
 -  <policy domain="coder" rights="none" pattern="EPS" />
 +  <policy domain="coder" rights="write" pattern="EPS" />
-== fly-term ==
+== fly-term (ENABLE IT) ==
 1) In launcher add --workdir /tmp --hide-tabbar
 2) Disable scrollbar
 3) Maximize window

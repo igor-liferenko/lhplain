@@ -1,4 +1,4 @@
-Install the following packages: make patch flex bison gv inkscape ed gawk libc6-dev python3-pyqt5 imagemagick gimp git wmctrl
+Install the following packages: make patch flex bison gv inkscape ed gawk libc6-dev python3-pyqt5 imagemagick gimp git wmctrl texlive-metapost
 == correct as root ==
 /etc/ImageMagick-6/policy.xml
 -  <policy domain="coder" rights="none" pattern="EPS" />

@@ -3,20 +3,24 @@ Install the following packages: make patch flex bison gv inkscape ed gawk libc6-
 /etc/ImageMagick-6/policy.xml
 -  <policy domain="coder" rights="none" pattern="EPS" />
 +  <policy domain="coder" rights="write" pattern="EPS" />
-== fly-term (ENABLE IT) ==
+== fly-term ==
+*) Enable terminal as root
 1) In launcher add --workdir /tmp --hide-tabbar
 2) Disable scrollbar
-3) Maximize window
-4) Set font 'Liberation Mono 24' ('stty size' must show '25 100')
-5) Set color scheme 'black on white'
-6) Add '\nopagenumbers' to command menu
-7) Set unlimited scrollback history
+3) Set unlimited scrollback history
+4) Maximize window
+5) Set font 'Liberation Mono 24' ('stty size' must show '25 100')
+6) Set color scheme 'black on white'
+7) Enable Модули -> Команды на панели инструментов and do
+     cat ~/lhplain/konsoletoolbarcommandsconfig >>~/.config/konsoletoolbarcommandsconfig
 8) cp /usr/share/konsole/default.keytab ~/.local/share/konsole/
      and change x7f -> b
    (personal preference)
+*) cat ~/lhplain/skel/.profile >>~/.profile
+*) cp ~/lhplain/skel/.bashrc ~/.bashrc
 ===============================================================
-cat ~/lhplain/bashrc >>~/.bashrc
 echo p none.map >~/.dvipsrc
+cat ~/lhplain/bashrc >>~/.bashrc
 mkdir ~/bin
 Re-login
 == mytex ==
@@ -63,8 +67,7 @@ Disable 'Показывать заголовок документа в заго�
 == dvips ==
 Unpack dvips repo
 make
-== keyboard ==
-15 characters are already missing in /usr/share/X11/xkb/symbols/ru -- `[]'~@#$^&{}|<>
-Just make another two characters missing via replacing \/ with «» by changing BKSL line
-  in /usr/share/X11/xkb/symbols/ru to use guillemotleft, guillemotright
-Make Menu the language switching key
+== Опции XKB ==
+Клавиши для смены раскладки: Menu
+Клавиши для выбора третьего уровня: Правый Alt
+Разное: Включить дополнительные типографические символы

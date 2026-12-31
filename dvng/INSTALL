@@ -1,0 +1,10 @@
+loc=$(dirname `kpsewhich -var-value=TEXMFCONFIG`)/texmf-var/fonts
+mkdir -p $loc/map/
+cp ~/lhplain/dvng/dvng.map $loc/map/
+mkdir -p $loc/type1/
+cp -r ~/lhplain/dvng/type1/* $loc/type1/
+mkdir -p $loc/tfm/
+cp -r ~/lhplain/dvng/tfm/* $loc/tfm/
+mkdir -p $loc/../tex/
+cp ~/lhplain/dvng/dnmacs.tex $loc/../tex/
+gcc -o ~/lhplain/dvng/devnag ~/lhplain/dvng/devnag.c

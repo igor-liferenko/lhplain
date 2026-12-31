@@ -1,4 +1,7 @@
-mkdir -p ~/.texmf-var/fonts/map/
-cp ~/lhplain/gbsnu/gbsnu.map ~/.texmf-var/fonts/map/
-cp -r ~/lhplain/gbsnu/type1/ ~/.texmf-var/fonts/
-cp -r ~/lhplain/gbsnu/tfm/ ~/.texmf-var/fonts/
+var=$(kpsewhich -var-value=TEXMFVAR)
+mkdir -p $var/fonts/map/
+cp ~/lhplain/gbsnu/gbsnu.map $var/fonts/map/
+mkdir -p $var/fonts/type1/
+cp -r ~/lhplain/gbsnu/type1/* $var/fonts/type1/
+mkdir -p $var/fonts/tfm/
+cp -r ~/lhplain/gbsnu/tfm/* $var/fonts/tfm/

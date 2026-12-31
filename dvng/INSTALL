@@ -1,4 +1,4 @@
-var=$(dirname `kpsewhich -var-value=TEXMFCONFIG`)/texmf-var
+var=$(kpsewhich -var-value=TEXMFVAR)
 mkdir -p $var/fonts/map/
 cp ~/lhplain/dvng/dvng.map $var/fonts/map/
 mkdir -p $var/fonts/type1/

@@ -1,0 +1,4 @@
+#!/bin/sh
+printf '{\\dn %s} %% %s\n' "$1" "$1" >/tmp/devnag.$$
+~/lhplain/dvng/devnag /tmp/devnag.$$ /dev/stdout | sed 's/.*}{/{/'
+rm /tmp/devnag.$$
